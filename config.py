@@ -56,6 +56,15 @@ DRAMAS = [
         "title_keywords": ["Oba Enna Awith Yanna", "ඔබ එන්න ඇවිත් යන්න"],
         "schedule_type": "WE",
     },
+    {
+        "drama_key": "aththamai_man_oyata_adarei",
+        "drama_name": "Aththamai Man Oyata Adarei (ඇත්තමයි මං ඔයාට ආදරෙයි)",
+        "channel_key": "hiru",
+        "channel_name": "HIRU TV",
+        "channel_id": "UCOtYyt7W5PmPnwQjWWF_Z-Q",
+        "title_keywords": ["Aththamai Man Oyata Adarei", "ඇත්තමයි මං ඔයාට ආදරෙයි"],
+        "schedule_type": "WD",
+    },
 
     # ================= DERANA =================
     {
@@ -112,6 +121,24 @@ DRAMAS = [
         "title_keywords": ["Thappara Katta", "තප්පර කට්ටා"],
         "schedule_type": "WE",
     },
+    {
+        "drama_key": "kolamba_kattiya",
+        "drama_name": "Kolamba Kattiya (කොළඹ කට්ටිය)",
+        "channel_key": "derana",
+        "channel_name": "DERANA",
+        "channel_id": "UCRDDfbYPHX_GUJ4lcQYTc8A",
+        "title_keywords": ["Kolamba Kattiya", "කොළඹ කට්ටිය"],
+        "schedule_type": "WD",
+    },
+    {
+        "drama_key": "husmak_lagin",
+        "drama_name": "Husmak Lagin (හුස්මක් ලඟින්)",
+        "channel_key": "derana",
+        "channel_name": "DERANA",
+        "channel_id": "UCRDDfbYPHX_GUJ4lcQYTc8A",
+        "title_keywords": ["Husmak Lagin", "හුස්මක් ලඟින්"],
+        "schedule_type": "WE",
+    },
 
     # ================= SIRASA TV =================
     {
@@ -157,6 +184,24 @@ DRAMAS = [
         "channel_name": "SIRASA TV",
         "channel_id": "UCn0XmAUFv6d2tofMFEesSNw",
         "title_keywords": ["Kotu", "කොටු"],
+        "schedule_type": "WD",
+    },
+    {
+        "drama_key": "ahankara_adare",
+        "drama_name": "Ahankara Adare (අහංකාර ආදරේ)",
+        "channel_key": "sirasa",
+        "channel_name": "SIRASA TV",
+        "channel_id": "UCn0XmAUFv6d2tofMFEesSNw",
+        "title_keywords": ["Ahankara Adare", "අහංකාර ආදරේ"],
+        "schedule_type": "WD",
+    },
+    {
+        "drama_key": "prema_dadayama",
+        "drama_name": "Prema Dadayama (ප්රේම දඩයම)",
+        "channel_key": "sirasa",
+        "channel_name": "SIRASA TV",
+        "channel_id": "UCn0XmAUFv6d2tofMFEesSNw",
+        "title_keywords": ["Prema Dadayama", "ප්රේම දඩයම"],
         "schedule_type": "WD",
     },
 
@@ -213,6 +258,33 @@ DRAMAS = [
         "channel_name": "SWARNAVAHINI",
         "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
         "title_keywords": ["Taxikaraya", "ටැක්සිකාරයා"],
+        "schedule_type": "WE",
+    },
+    {
+        "drama_key": "ahasin_eha",
+        "drama_name": "Ahasin Eha (අහසින් එහා)",
+        "channel_key": "swarnavahini",
+        "channel_name": "SWARNAVAHINI",
+        "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
+        "title_keywords": ["Ahasin Eha", "අහසින් එහා"],
+        "schedule_type": "WD",
+    },
+    {
+        "drama_key": "natath_ayek_sura_mathin",
+        "drama_name": "Natath Ayek Sura Mathin (නටත් අයෙක් සුරා මතින්)",
+        "channel_key": "swarnavahini",
+        "channel_name": "SWARNAVAHINI",
+        "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
+        "title_keywords": ["Natath Ayek Sura Mathin", "නටත් අයෙක් සුරා මතින්"],
+        "schedule_type": "WE",
+    },
+    {
+        "drama_key": "jaffnadaraya",
+        "drama_name": "Jaffnadaraya (ජැෆ්නාදරය)",
+        "channel_key": "swarnavahini",
+        "channel_name": "SWARNAVAHINI",
+        "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
+        "title_keywords": ["Jaffnadaraya", "ජැෆ්නාදරය"],
         "schedule_type": "WE",
     },
 

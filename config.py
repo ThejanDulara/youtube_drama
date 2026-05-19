@@ -250,12 +250,12 @@ DRAMAS = [
         "schedule_type": "WD",
     },
     {
-        "drama_key": "mama_saha_oba",
-        "drama_name": "Mama Saha Oba (මම සහ ඔබ)",
+        "drama_key": "sihina_warsha",
+        "drama_name": "Sihina Warsha (සිහින වර්ෂා)",
         "channel_key": "itn",
         "channel_name": "ITN",
         "channel_id": "UCQTcNhAZidy1i9wwmdgf2Lw",
-        "title_keywords": ["Mama Saha Oba", "මම සහ ඔබ"],
+        "title_keywords": ["Sihina Warsha", "සිහින වර්ෂා"],
         "schedule_type": "WD",
     },
     {
@@ -297,12 +297,12 @@ DRAMAS = [
 
     # ================= RUPAVAHINI =================
     {
-        "drama_key": "bedda_addara",
-        "drama_name": "Bedda Addara (බැද්ද අද්දර)",
+        "drama_key": "gettuwa",
+        "drama_name": "Gettuwa (ගේට්ටුවා)",
         "channel_key": "rupavahini",
         "channel_name": "RUPAVAHINI",
         "channel_id": "UCT83ymyAGm7Gnk_4ifxjxIA",
-        "title_keywords": ["Bedda Addara", "බැද්ද අද්දර"],
+        "title_keywords": ["Gettuwa", "ගේට්ටුවා"],
         "schedule_type": "WD",
     },
 

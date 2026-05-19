@@ -29,15 +29,7 @@ DRAMAS = [
         "title_keywords": ["Ron Soyaa", "රොන් සොයා"],
         "schedule_type": "WD",
     },
-    {
-        "drama_key": "tharu_adare",
-        "drama_name": "Tharu Adare (තරු ආදරේ)",
-        "channel_key": "hiru",
-        "channel_name": "HIRU TV",
-        "channel_id": "UCOtYyt7W5PmPnwQjWWF_Z-Q",
-        "title_keywords": ["Tharu Adare", "තරු ආදරේ"],
-        "schedule_type": "WD",
-    },
+
     {
         "drama_key": "chanchala_rekha",
         "drama_name": "Chanchala Rekha (චංචල රේඛා)",
@@ -94,15 +86,7 @@ DRAMAS = [
         "title_keywords": ["Deweni Inima", "දෙවෙනි ඉනිම"],
         "schedule_type": "WD",
     },
-    {
-        "drama_key": "hithagannama_bari_kathawak",
-        "drama_name": "Hithagannama Bari Kathawak (හිතාගන්නම බැරි කතාවක්)",
-        "channel_key": "derana",
-        "channel_name": "DERANA",
-        "channel_id": "UCRDDfbYPHX_GUJ4lcQYTc8A",
-        "title_keywords": ["Hithagannama Bari Kathawak", "හිතාගන්නම බැරි කතාවක්"],
-        "schedule_type": "WD",
-    },
+
     {
         "drama_key": "man_adarei",
         "drama_name": "Man Adarei (මං ආදරෙයි)",
@@ -111,15 +95,6 @@ DRAMAS = [
         "channel_id": "UCRDDfbYPHX_GUJ4lcQYTc8A",
         "title_keywords": ["Man Adarei", "මං ආදරෙයි"],
         "schedule_type": "WD",
-    },
-    {
-        "drama_key": "thappara_katta",
-        "drama_name": "Thappara Katta (තප්පර කට්ටා)",
-        "channel_key": "derana",
-        "channel_name": "DERANA",
-        "channel_id": "UCRDDfbYPHX_GUJ4lcQYTc8A",
-        "title_keywords": ["Thappara Katta", "තප්පර කට්ටා"],
-        "schedule_type": "WE",
     },
     {
         "drama_key": "kolamba_kattiya",
@@ -168,15 +143,7 @@ DRAMAS = [
         "title_keywords": ["Maayavi", "මායාවී"],
         "schedule_type": "WD",
     },
-    {
-        "drama_key": "aalawanthi",
-        "drama_name": "Aalawanthi (ආලවන්තී)",
-        "channel_key": "sirasa",
-        "channel_name": "SIRASA TV",
-        "channel_id": "UCn0XmAUFv6d2tofMFEesSNw",
-        "title_keywords": ["Aalawanthi", "ආලවන්තී"],
-        "schedule_type": "WD",
-    },
+
     {
         "drama_key": "kotu",
         "drama_name": "Kotu (කොටු)",
@@ -224,15 +191,7 @@ DRAMAS = [
         "title_keywords": ["Hiripoda Wessa", "හිරිපොද වැස්ස"],
         "schedule_type": "WD",
     },
-    {
-        "drama_key": "maa",
-        "drama_name": "Maa (මා)",
-        "channel_key": "swarnavahini",
-        "channel_name": "SWARNAVAHINI",
-        "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
-        "title_keywords": ["Maa", "මා"],
-        "schedule_type": "WD",
-    },
+
     {
         "drama_key": "pirimi_lamai",
         "drama_name": "Pirimi Lamai (පිරිමි ළමයි)",
@@ -251,15 +210,7 @@ DRAMAS = [
         "title_keywords": ["Jahuta", "ජහුටා"],
         "schedule_type": "WD",
     },
-    {
-        "drama_key": "taxikaraya",
-        "drama_name": "Taxikaraya (ටැක්සිකාරයා)",
-        "channel_key": "swarnavahini",
-        "channel_name": "SWARNAVAHINI",
-        "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
-        "title_keywords": ["Taxikaraya", "ටැක්සිකාරයා"],
-        "schedule_type": "WE",
-    },
+
     {
         "drama_key": "ahasin_eha",
         "drama_name": "Ahasin Eha (අහසින් එහා)",
@@ -354,15 +305,7 @@ DRAMAS = [
         "title_keywords": ["Bedda Addara", "බැද්ද අද්දර"],
         "schedule_type": "WD",
     },
-    {
-        "drama_key": "adaraniya_minisek",
-        "drama_name": "Adaraniya Minisek (ආදරණීය මිනිසෙක්)",
-        "channel_key": "rupavahini",
-        "channel_name": "RUPAVAHINI",
-        "channel_id": "UCT83ymyAGm7Gnk_4ifxjxIA",
-        "title_keywords": ["Adaraniya Minisek", "ආදරණීය මිනිසෙක්"],
-        "schedule_type": "WE",
-    },
+
     {
         "drama_key": "dorakada_dewola",
         "drama_name": "Dorakada Dewola (දොරකඩ දෙවොල)",

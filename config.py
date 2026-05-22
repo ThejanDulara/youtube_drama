@@ -117,15 +117,6 @@ DRAMAS = [
 
     # ================= SIRASA TV =================
     {
-        "drama_key": "kalu_ahasa",
-        "drama_name": "Kalu Ahasa (කළු අහස)",
-        "channel_key": "sirasa",
-        "channel_name": "SIRASA TV",
-        "channel_id": "UCn0XmAUFv6d2tofMFEesSNw",
-        "title_keywords": ["Kalu Ahasa", "කළු අහස"],
-        "schedule_type": "WD",
-    },
-    {
         "drama_key": "aaley",
         "drama_name": "Aaley (ආලේ)",
         "channel_key": "sirasa",

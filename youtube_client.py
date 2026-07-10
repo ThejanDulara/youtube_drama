@@ -27,6 +27,8 @@ def date_variants(target_date):
         f"{day} {month_name} {year}",
         d.strftime("%d/%m/%Y"),
         d.strftime("%d-%m-%Y"),
+        d.strftime("%Y.%m.%d"),
+        d.strftime("%d.%m.%Y"),
     ]
 
 import pytz

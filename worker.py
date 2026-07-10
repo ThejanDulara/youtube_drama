@@ -42,7 +42,7 @@ def run_for_date(target_date):
     for d in DRAMAS:
         # Skip if drama schedule doesn't match target date type
         drama_type = d.get("schedule_type", "WD")
-        if drama_type != current_schedule_type:
+        if drama_type != "DAILY" and drama_type != current_schedule_type:
             continue
 
         base_row = {

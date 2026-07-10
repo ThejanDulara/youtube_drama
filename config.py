@@ -29,16 +29,6 @@ DRAMAS = [
         "title_keywords": ["Ron Soyaa", "රොන් සොයා"],
         "schedule_type": "WD",
     },
-
-    {
-        "drama_key": "chanchala_rekha",
-        "drama_name": "Chanchala Rekha (චංචල රේඛා)",
-        "channel_key": "hiru",
-        "channel_name": "HIRU TV",
-        "channel_id": "UCOtYyt7W5PmPnwQjWWF_Z-Q",
-        "title_keywords": ["Chanchala Rekha", "චංචල රේඛා"],
-        "schedule_type": "WD",
-    },
     {
         "drama_key": "oba_enna_awith_yanna",
         "drama_name": "Oba Enna Awith Yanna (ඔබ එන්න ඇවිත් යන්න)",
@@ -55,6 +45,15 @@ DRAMAS = [
         "channel_name": "HIRU TV",
         "channel_id": "UCOtYyt7W5PmPnwQjWWF_Z-Q",
         "title_keywords": ["Aththamai Man Oyata Adarei", "ඇත්තමයි මං ඔයාට ආදරෙයි"],
+        "schedule_type": "WD",
+    },
+    {
+        "drama_key": "baddegama",
+        "drama_name": "Baddegama (බැද්දේගම)",
+        "channel_key": "hiru",
+        "channel_name": "HIRU TV",
+        "channel_id": "UCOtYyt7W5PmPnwQjWWF_Z-Q",
+        "title_keywords": ["Baddegama", "බැද්දේගම"],
         "schedule_type": "WD",
     },
 
@@ -77,16 +76,6 @@ DRAMAS = [
         "title_keywords": ["Sangeethe", "සංගීතේ"],
         "schedule_type": "WD",
     },
-    {
-        "drama_key": "deweni_inima",
-        "drama_name": "Deweni Inima (දෙවෙනි ඉනිම)",
-        "channel_key": "derana",
-        "channel_name": "DERANA",
-        "channel_id": "UCRDDfbYPHX_GUJ4lcQYTc8A",
-        "title_keywords": ["Deweni Inima", "දෙවෙනි ඉනිම"],
-        "schedule_type": "WD",
-    },
-
     {
         "drama_key": "man_adarei",
         "drama_name": "Man Adarei (මං ආදරෙයි)",
@@ -112,6 +101,15 @@ DRAMAS = [
         "channel_name": "DERANA",
         "channel_id": "UCRDDfbYPHX_GUJ4lcQYTc8A",
         "title_keywords": ["Husmak Lagin", "හුස්මක් ලඟින්"],
+        "schedule_type": "WD",
+    },
+    {
+        "drama_key": "ae_awidin",
+        "drama_name": "Ae Awidin (ඈ ඇවිදින්)",
+        "channel_key": "derana",
+        "channel_name": "DERANA",
+        "channel_id": "UCRDDfbYPHX_GUJ4lcQYTc8A",
+        "title_keywords": ["Ae Awidin", "ඈ ඇවිදින්"],
         "schedule_type": "WE",
     },
 
@@ -132,16 +130,6 @@ DRAMAS = [
         "channel_name": "SIRASA TV",
         "channel_id": "UCn0XmAUFv6d2tofMFEesSNw",
         "title_keywords": ["Maayavi", "මායාවී"],
-        "schedule_type": "WD",
-    },
-
-    {
-        "drama_key": "kotu",
-        "drama_name": "Kotu (කොටු)",
-        "channel_key": "sirasa",
-        "channel_name": "SIRASA TV",
-        "channel_id": "UCn0XmAUFv6d2tofMFEesSNw",
-        "title_keywords": ["Kotu", "කොටු"],
         "schedule_type": "WD",
     },
     {
@@ -165,31 +153,12 @@ DRAMAS = [
 
     # ================= SWARNAVAHINI =================
     {
-        "drama_key": "sinto",
-        "drama_name": "Sinto (සින්ටෝ)",
-        "channel_key": "swarnavahini",
-        "channel_name": "SWARNAVAHINI",
-        "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
-        "title_keywords": ["Sinto", "සින්ටෝ"],
-        "schedule_type": "WD",
-    },
-    {
         "drama_key": "hiripoda_wessa",
         "drama_name": "Hiripoda Wessa (හිරිපොද වැස්ස)",
         "channel_key": "swarnavahini",
         "channel_name": "SWARNAVAHINI",
         "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
         "title_keywords": ["Hiripoda Wessa", "හිරිපොද වැස්ස"],
-        "schedule_type": "WD",
-    },
-
-    {
-        "drama_key": "pirimi_lamai",
-        "drama_name": "Pirimi Lamai (පිරිමි ළමයි)",
-        "channel_key": "swarnavahini",
-        "channel_name": "SWARNAVAHINI",
-        "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
-        "title_keywords": ["Pirimi Lamai", "පිරිමි ළමයි"],
         "schedule_type": "WD",
     },
     {
@@ -199,16 +168,6 @@ DRAMAS = [
         "channel_name": "SWARNAVAHINI",
         "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
         "title_keywords": ["Jahuta", "ජහුටා"],
-        "schedule_type": "WD",
-    },
-
-    {
-        "drama_key": "ahasin_eha",
-        "drama_name": "Ahasin Eha (අහසින් එහා)",
-        "channel_key": "swarnavahini",
-        "channel_name": "SWARNAVAHINI",
-        "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
-        "title_keywords": ["Ahasin Eha", "අහසින් එහා"],
         "schedule_type": "WD",
     },
     {
@@ -229,17 +188,26 @@ DRAMAS = [
         "title_keywords": ["Jaffnadaraya", "ජැෆ්නාදරය"],
         "schedule_type": "WE",
     },
-
-    # ================= ITN =================
     {
-        "drama_key": "pahe_lamai",
-        "drama_name": "Pahe Lamai (පහේ ළමයි)",
-        "channel_key": "itn",
-        "channel_name": "ITN",
-        "channel_id": "UCQTcNhAZidy1i9wwmdgf2Lw",
-        "title_keywords": ["Pahe Lamai", "පහේ ළමයි"],
+        "drama_key": "bolt_anayak",
+        "drama_name": "Bolt Anayak (බෝල්ට් ඇණයක්)",
+        "channel_key": "swarnavahini",
+        "channel_name": "SWARNAVAHINI",
+        "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
+        "title_keywords": ["Bolt Anayak", "බෝල්ට් ඇණයක්"],
         "schedule_type": "WD",
     },
+    {
+        "drama_key": "amuthu_kalliya",
+        "drama_name": "Amuthu Kalliya (අමුතු කල්ලිය)",
+        "channel_key": "swarnavahini",
+        "channel_name": "SWARNAVAHINI",
+        "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
+        "title_keywords": ["Amuthu Kalliya", "අමුතු කල්ලිය"],
+        "schedule_type": "WD",
+    },
+
+    # ================= ITN =================
     {
         "drama_key": "sihina_warsha",
         "drama_name": "Sihina Warsha (සිහින වර්ෂා)",
@@ -277,13 +245,31 @@ DRAMAS = [
         "schedule_type": "WE",
     },
     {
-        "drama_key": "patti_gedara",
-        "drama_name": "Patti Gedara (පට්ටි ගෙදර)",
+        "drama_key": "sanwaraya",
+        "drama_name": "Sanwaraya (සංවරය)",
         "channel_key": "itn",
         "channel_name": "ITN",
         "channel_id": "UCQTcNhAZidy1i9wwmdgf2Lw",
-        "title_keywords": ["Patti Gedara", "පට්ටි ගෙදර"],
+        "title_keywords": ["Sanwaraya", "සංවරය"],
         "schedule_type": "WE",
+    },
+    {
+        "drama_key": "asandhimitha",
+        "drama_name": "Asandhimitha (අසංධිමිත)",
+        "channel_key": "itn",
+        "channel_name": "ITN",
+        "channel_id": "UCQTcNhAZidy1i9wwmdgf2Lw",
+        "title_keywords": ["Asandhimitha", "අසංධිමිත"],
+        "schedule_type": "WE",
+    },
+    {
+        "drama_key": "deiyangema_pihitai",
+        "drama_name": "Deiyangema Pihitai (දෙයියන්ගේම පිහිටයි)",
+        "channel_key": "itn",
+        "channel_name": "ITN",
+        "channel_id": "UCQTcNhAZidy1i9wwmdgf2Lw",
+        "title_keywords": ["Deiyangema Pihitai", "දෙයියන්ගේම පිහිටයි"],
+        "schedule_type": "WD",
     },
 
     # ================= RUPAVAHINI =================
@@ -297,14 +283,60 @@ DRAMAS = [
         "schedule_type": "WD",
     },
 
+    # ================= DAILY NEWS PROGRAMS =================
     {
-        "drama_key": "dorakada_dewola",
-        "drama_name": "Dorakada Dewola (දොරකඩ දෙවොල)",
+        "drama_key": "hiru_news_655",
+        "drama_name": "Hiru TV News 6:55 PM (හිරු සවස 6.55 ප්‍රධාන ප්‍රවෘත්ති විකාශය)",
+        "channel_key": "hiru",
+        "channel_name": "Hiru News",
+        "channel_id": "UCckltLEhFLv8Xz_lQhYfwmg",
+        "title_keywords": ["Hiru TV NEWS", "සවස 6.55"],
+        "schedule_type": "DAILY",
+    },
+    {
+        "drama_key": "ada_derana_655",
+        "drama_name": "Ada Derana Prime Time News Bulletin (අද දෙරණ 6.55 ප්‍රධාන පුවත් විකාශය)",
+        "channel_key": "derana",
+        "channel_name": "Ada Derana",
+        "channel_id": "UCCK3OZi788Ok44K97WAhLKQ",
+        "title_keywords": ["Ada Derana Prime Time News Bulletin", "6.55"],
+        "schedule_type": "DAILY",
+    },
+    {
+        "drama_key": "swarnavahini_news_650",
+        "drama_name": "LIVE AT SRI LANKA 6:50 PM (06.50 ප්‍රධාන ප්‍රවෘත්ති විකාශය)",
+        "channel_key": "swarnavahini",
+        "channel_name": "Swarnavahini News - Live",
+        "channel_id": "UCcijXxFzSXgoM6q9cCtT9PA",
+        "title_keywords": ["LIVE AT SRI LANKA", "06.50"],
+        "schedule_type": "DAILY",
+    },
+    {
+        "drama_key": "itn_news_630",
+        "drama_name": "ITN News 6:30 PM",
+        "channel_key": "itn",
+        "channel_name": "ITN News",
+        "channel_id": "UCV66ictLH2DZehG1tH0G5KA",
+        "title_keywords": ["ITN News", "06.30"],
+        "schedule_type": "DAILY",
+    },
+    {
+        "drama_key": "rupavahini_news_800",
+        "drama_name": "Rupavahini Sinhala News 8:00 PM (රූපවාහිනී 08.00 සිංහල ප්‍රවෘත්ති)",
         "channel_key": "rupavahini",
-        "channel_name": "RUPAVAHINI",
-        "channel_id": "UCT83ymyAGm7Gnk_4ifxjxIA",
-        "title_keywords": ["Dorakada Dewola", "දොරකඩ දෙවොල"],
-        "schedule_type": "WE",
+        "channel_name": "Rupavahini News",
+        "channel_id": "UCPXSUKHTNc1_hnHuj-UiQWQ",
+        "title_keywords": ["Rupavahini Sinhala News", "08.00"],
+        "schedule_type": "DAILY",
+    },
+    {
+        "drama_key": "news1st_news_700",
+        "drama_name": "News 1st Prime Time Sinhala News 7:00 PM (රාත්‍රී 7.00 ප්‍රධාන ප්‍රවෘත්ති)",
+        "channel_key": "sirasa",
+        "channel_name": "Newsfirst Sri Lanka",
+        "channel_id": "UCgnFSj7jQffD5V5m05j4dPw",
+        "title_keywords": ["News 1st", "7 PM"],
+        "schedule_type": "DAILY",
     },
 ]
 

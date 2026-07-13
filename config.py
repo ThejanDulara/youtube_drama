@@ -236,15 +236,6 @@ DRAMAS = [
         "schedule_type": "WD",
     },
     {
-        "drama_key": "mage_iperani_pemwathi",
-        "drama_name": "Mage Iperani Pemwathi",
-        "channel_key": "itn",
-        "channel_name": "ITN",
-        "channel_id": "UCQTcNhAZidy1i9wwmdgf2Lw",
-        "title_keywords": ["Mage Iperani Pemwathi", "මගේ ඉපැරණි පෙම්වතී"],
-        "schedule_type": "WE",
-    },
-    {
         "drama_key": "sanwaraya",
         "drama_name": "Sanwaraya (සංවරය)",
         "channel_key": "itn",

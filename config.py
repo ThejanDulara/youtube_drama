@@ -283,6 +283,8 @@ DRAMAS = [
         "channel_id": "UCckltLEhFLv8Xz_lQhYfwmg",
         "title_keywords": ["Hiru TV NEWS", "සවස 6.55"],
         "schedule_type": "DAILY",
+        "all_keywords_required": True,
+        "exclude_keywords": ["Repeat"],
     },
     {
         "drama_key": "ada_derana_655",
@@ -292,6 +294,8 @@ DRAMAS = [
         "channel_id": "UCCK3OZi788Ok44K97WAhLKQ",
         "title_keywords": ["Ada Derana Prime Time News Bulletin", "6.55"],
         "schedule_type": "DAILY",
+        "all_keywords_required": True,
+        "exclude_keywords": ["Repeat"],
     },
     {
         "drama_key": "swarnavahini_news_650",
@@ -301,6 +305,8 @@ DRAMAS = [
         "channel_id": "UCcijXxFzSXgoM6q9cCtT9PA",
         "title_keywords": ["LIVE AT SRI LANKA", "06.50"],
         "schedule_type": "DAILY",
+        "all_keywords_required": True,
+        "exclude_keywords": ["Repeat"],
     },
     {
         "drama_key": "itn_news_630",
@@ -310,6 +316,8 @@ DRAMAS = [
         "channel_id": "UCV66ictLH2DZehG1tH0G5KA",
         "title_keywords": ["ITN News", "06.30"],
         "schedule_type": "DAILY",
+        "all_keywords_required": True,
+        "exclude_keywords": ["Repeat"],
     },
     {
         "drama_key": "rupavahini_news_800",
@@ -319,6 +327,8 @@ DRAMAS = [
         "channel_id": "UCPXSUKHTNc1_hnHuj-UiQWQ",
         "title_keywords": ["Rupavahini Sinhala News", "08.00"],
         "schedule_type": "DAILY",
+        "all_keywords_required": True,
+        "exclude_keywords": ["Repeat"],
     },
     {
         "drama_key": "news1st_news_700",
@@ -328,6 +338,8 @@ DRAMAS = [
         "channel_id": "UCgnFSj7jQffD5V5m05j4dPw",
         "title_keywords": ["News 1st", "7 PM"],
         "schedule_type": "DAILY",
+        "all_keywords_required": True,
+        "exclude_keywords": ["Repeat"],
     },
 ]
 

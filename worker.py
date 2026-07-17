@@ -72,7 +72,9 @@ def run_for_date(target_date):
                 channel_id=d["channel_id"],
                 keywords=d["title_keywords"],
                 target_date=target_date,
-                tz_name=TZ
+                tz_name=TZ,
+                all_keywords_required=d.get("all_keywords_required", False),
+                exclude_keywords=d.get("exclude_keywords")
             )
 
             if not found:

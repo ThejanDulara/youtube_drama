@@ -33,7 +33,7 @@ def date_variants(target_date):
 
 import pytz
 
-def find_video_for_date(youtube, channel_id: str, keywords: list[str], target_date, tz_name="Asia/Colombo"):
+def find_video_for_date(youtube, channel_id: str, keywords: list[str], target_date, tz_name="Asia/Colombo", all_keywords_required=False, exclude_keywords=None):
     # Define search window: 6:00 PM on target_date to 6:00 PM next day (LK time)
     tz = pytz.timezone(tz_name)
     start_dt_lk = tz.localize(datetime.combine(target_date, datetime.strptime("18:00", "%H:%M").time()))
@@ -56,15 +56,24 @@ def find_video_for_date(youtube, channel_id: str, keywords: list[str], target_da
 
     variants = [normalize(v) for v in date_variants(target_date)]
     kw_norms = [normalize(k) for k in keywords]
+    exclude_norms = [normalize(x) for x in exclude_keywords] if exclude_keywords else []
 
     for item in resp.get("items", []):
         sn = item.get("snippet", {})
         title = sn.get("title", "")
         title_n = normalize(title)
 
-        # Must contain drama keyword
-        if not any(k in title_n for k in kw_norms):
+        # Must NOT contain exclude keywords
+        if exclude_norms and any(x in title_n for x in exclude_norms):
             continue
+
+        # Must contain drama keyword
+        if all_keywords_required:
+            if not all(k in title_n for k in kw_norms):
+                continue
+        else:
+            if not any(k in title_n for k in kw_norms):
+                continue
 
         # Must contain exact target date
         if not any(v in title_n for v in variants):

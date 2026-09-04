@@ -299,11 +299,11 @@ DRAMAS = [
     },
     {
         "drama_key": "swarnavahini_news_650",
-        "drama_name": "LIVE AT SRI LANKA 6:50 PM (06.50 ප්‍රධාන ප්‍රවෘත්ති විකාශය)",
+        "drama_name": "Swarnavahini News 6:50 PM (06.50 ප්‍රධාන ප්‍රවෘත්ති විකාශය)",
         "channel_key": "swarnavahini",
         "channel_name": "Swarnavahini News - Live",
         "channel_id": "UCcijXxFzSXgoM6q9cCtT9PA",
-        "title_keywords": ["LIVE AT SRI LANKA", "06.50"],
+        "title_keywords": ["06.50", "ප්‍රධාන ප්‍රවෘත්ති විකාශය"],
         "schedule_type": "DAILY",
         "all_keywords_required": True,
         "exclude_keywords": ["Repeat"],

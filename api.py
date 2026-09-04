@@ -36,18 +36,10 @@ def metrics():
     where_sql = ("WHERE " + " AND ".join(where)) if where else ""
 
     q = f"""
-    SELECT
-      drama_key, drama_name, episode_number,
-      channel_key, channel_name,
-      target_date, schedule_type,
-      video_id, video_title, video_url, video_published_at,
-      views, likes, comments,
-      scrape_status, scrape_note,
-      created_at
-      FROM youtube_episode_metrics
-      {where_sql}
-      ORDER BY target_date DESC, drama_key ASC
-      LIMIT 5000
+    SELECT *
+    FROM youtube_episode_metrics
+    {where_sql}
+    ORDER BY target_date DESC, drama_key ASC
     """
 
     with engine.begin() as conn:

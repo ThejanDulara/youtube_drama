@@ -274,6 +274,53 @@ DRAMAS = [
         "schedule_type": "WD",
     },
 
+    # ================= AHASA TV =================
+    {
+        "drama_key": "me_mohotha_matha_nawathinna",
+        "drama_name": "Me Mohotha Matha Nawathinna (මේ මොහොත මත නවතින්න)",
+        "channel_key": "ahasa",
+        "channel_name": "AHASA TV",
+        "channel_id": "UCWyIqjtOdyw1hNMnxE8faVg",
+        "title_keywords": ["Me Mohotha Matha Nawathinna", "මේ මොහොත මත නවතින්න"],
+        "schedule_type": "WD",
+    },
+    {
+        "drama_key": "awasan_chayaroopaya",
+        "drama_name": "Awasan Chayaroopaya (අවසන් ඡායාරූපය)",
+        "channel_key": "ahasa",
+        "channel_name": "AHASA TV",
+        "channel_id": "UCWyIqjtOdyw1hNMnxE8faVg",
+        "title_keywords": ["Awasan Chayaroopaya", "අවසන් ඡායාරූපය"],
+        "schedule_type": "WD",
+    },
+    {
+        "drama_key": "kan_maale",
+        "drama_name": "Kan Maale (කණ් මාලේ)",
+        "channel_key": "ahasa",
+        "channel_name": "AHASA TV",
+        "channel_id": "UCWyIqjtOdyw1hNMnxE8faVg",
+        "title_keywords": ["Kan Maale", "කණ් මාලේ"],
+        "schedule_type": "WD",
+    },
+    {
+        "drama_key": "kotuwa_pita_kotuwa",
+        "drama_name": "Kotuwa Pita Kotuwa (කොටුව පිට කොටුව)",
+        "channel_key": "ahasa",
+        "channel_name": "AHASA TV",
+        "channel_id": "UCWyIqjtOdyw1hNMnxE8faVg",
+        "title_keywords": ["Kotuwa Pita Kotuwa", "කොටුව පිට කොටුව"],
+        "schedule_type": "WD",
+    },
+    {
+        "drama_key": "manawari",
+        "drama_name": "Manawari (මානාවාරි)",
+        "channel_key": "ahasa",
+        "channel_name": "AHASA TV",
+        "channel_id": "UCWyIqjtOdyw1hNMnxE8faVg",
+        "title_keywords": ["Manawari", "මානාවාරි"],
+        "schedule_type": "WE",
+    },
+
     # ================= DAILY NEWS PROGRAMS =================
     {
         "drama_key": "hiru_news_655",

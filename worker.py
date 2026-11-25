@@ -120,7 +120,11 @@ def run_for_date(target_date):
     ])
 
     if SMTP_USER and SMTP_PASS and REPORT_TO:
-        send_report(SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, REPORT_TO, subject, body)
+        try:
+            send_report(SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, REPORT_TO, subject, body)
+            print(f"Email report sent successfully to {REPORT_TO}")
+        except Exception as e:
+            print(f"Warning: Failed to send email report: {e}")
 
     return {"found": ok, "not_found": not_found, "errors": errors, "lines": lines}
 

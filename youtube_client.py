@@ -25,6 +25,8 @@ def date_variants(target_date):
         d.strftime("%Y-%m-%d"),
         f"{ordinal(day)} {month_name} {year}",
         f"{day} {month_name} {year}",
+        f"{ordinal(day)} {month_name}",
+        f"{day} {month_name}",
         d.strftime("%d/%m/%Y"),
         d.strftime("%d-%m-%Y"),
         d.strftime("%Y.%m.%d"),
@@ -76,7 +78,7 @@ def find_video_for_date(youtube, channel_id: str, keywords: list[str], target_da
                 continue
 
         # Must contain exact target date
-        if not any(v in title_n for v in variants):
+        if not any(re.search(rf"(?<!\d){re.escape(v)}(?!\d)", title_n) for v in variants):
             continue
 
         return {

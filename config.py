@@ -48,12 +48,12 @@ DRAMAS = [
         "schedule_type": "WD",
     },
     {
-        "drama_key": "baddegama",
-        "drama_name": "Baddegama (බැද්දේගම)",
+        "drama_key": "marambari",
+        "drama_name": "Marambari (මාරම්බරී)",
         "channel_key": "hiru",
         "channel_name": "HIRU TV",
         "channel_id": "UCOtYyt7W5PmPnwQjWWF_Z-Q",
-        "title_keywords": ["Baddegama", "බැද්දේගම"],
+        "title_keywords": ["Marambari", "මාරම්බරී"],
         "schedule_type": "WD",
     },
 
@@ -68,8 +68,8 @@ DRAMAS = [
         "schedule_type": "WD",
     },
     {
-        "drama_key": "sangeethe",
-        "drama_name": "Sangeethe (සංගීතේ)",
+        "drama_key": "sangeethe_s2",
+        "drama_name": "Sangeethe Season 02 (සංගීතේ)",
         "channel_key": "derana",
         "channel_name": "DERANA",
         "channel_id": "UCRDDfbYPHX_GUJ4lcQYTc8A",
@@ -86,12 +86,12 @@ DRAMAS = [
         "schedule_type": "WD",
     },
     {
-        "drama_key": "kolamba_kattiya",
-        "drama_name": "Kolamba Kattiya (කොළඹ කට්ටිය)",
+        "drama_key": "hathweni_manali",
+        "drama_name": "Hathweni Manali (හත්වෙනි මනාලි)",
         "channel_key": "derana",
         "channel_name": "DERANA",
         "channel_id": "UCRDDfbYPHX_GUJ4lcQYTc8A",
-        "title_keywords": ["Kolamba Kattiya", "කොළඹ කට්ටිය"],
+        "title_keywords": ["Hathweni Manali", "හත්වෙනි මනාලි"],
         "schedule_type": "WD",
     },
     {
@@ -209,12 +209,12 @@ DRAMAS = [
 
     # ================= ITN =================
     {
-        "drama_key": "sihina_warsha",
-        "drama_name": "Sihina Warsha (සිහින වර්ෂා)",
+        "drama_key": "haadu",
+        "drama_name": "Haadu (හාදු)",
         "channel_key": "itn",
         "channel_name": "ITN",
         "channel_id": "UCQTcNhAZidy1i9wwmdgf2Lw",
-        "title_keywords": ["Sihina Warsha", "සිහින වර්ෂා"],
+        "title_keywords": ["Haadu", "හාදු"],
         "schedule_type": "WD",
     },
     {
@@ -227,12 +227,12 @@ DRAMAS = [
         "schedule_type": "WD",
     },
     {
-        "drama_key": "visekari",
-        "drama_name": "Visekari (විසේකාරී)",
+        "drama_key": "meesha",
+        "drama_name": "Meesha (මීෂා)",
         "channel_key": "itn",
         "channel_name": "ITN",
         "channel_id": "UCQTcNhAZidy1i9wwmdgf2Lw",
-        "title_keywords": ["Visekari", "විසේකාරී"],
+        "title_keywords": ["Meesha", "මීෂා"],
         "schedule_type": "WD",
     },
     {
@@ -245,12 +245,12 @@ DRAMAS = [
         "schedule_type": "WE",
     },
     {
-        "drama_key": "asandhimitha",
-        "drama_name": "Asandhimitha (අසංධිමිත)",
+        "drama_key": "saree",
+        "drama_name": "Saree (සාරි)",
         "channel_key": "itn",
         "channel_name": "ITN",
         "channel_id": "UCQTcNhAZidy1i9wwmdgf2Lw",
-        "title_keywords": ["Asandhimitha", "අසංධිමිත"],
+        "title_keywords": ["Saree", "සාරි"],
         "schedule_type": "WE",
     },
     {
@@ -265,12 +265,12 @@ DRAMAS = [
 
     # ================= RUPAVAHINI =================
     {
-        "drama_key": "gettuwa",
-        "drama_name": "Gettuwa (ගේට්ටුවා)",
+        "drama_key": "sellakkarayo",
+        "drama_name": "Sellakkarayo (සෙල්ලක්කාරයෝ)",
         "channel_key": "rupavahini",
         "channel_name": "RUPAVAHINI",
         "channel_id": "UCT83ymyAGm7Gnk_4ifxjxIA",
-        "title_keywords": ["Gettuwa", "ගේට්ටුවා"],
+        "title_keywords": ["Sellakkarayo", "සෙල්ලක්කාරයෝ"],
         "schedule_type": "WD",
     },
 

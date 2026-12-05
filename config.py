@@ -206,6 +206,24 @@ DRAMAS = [
         "title_keywords": ["Amuthu Kalliya", "අමුතු කල්ලිය"],
         "schedule_type": "WD",
     },
+    {
+        "drama_key": "sasara_yaathra",
+        "drama_name": "Sasara Yaathra (සසර යාත්‍රා)",
+        "channel_key": "swarnavahini",
+        "channel_name": "SWARNAVAHINI",
+        "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
+        "title_keywords": ["Sasara Yaathra", "සසර යාත්‍රා"],
+        "schedule_type": "WE",
+    },
+    {
+        "drama_key": "weli_kadadhahi",
+        "drama_name": "Weli Kadadhahi (වැලි කඩදහි)",
+        "channel_key": "swarnavahini",
+        "channel_name": "SWARNAVAHINI",
+        "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
+        "title_keywords": ["Weli Kadadhahi", "වැලි කඩදහි"],
+        "schedule_type": "WE",
+    },
 
     # ================= ITN =================
     {
@@ -261,6 +279,15 @@ DRAMAS = [
         "channel_id": "UCQTcNhAZidy1i9wwmdgf2Lw",
         "title_keywords": ["Deiyangema Pihitai", "දෙයියන්ගේම පිහිටයි"],
         "schedule_type": "WD",
+    },
+    {
+        "drama_key": "irthu",
+        "drama_name": "Irthu (ඉර්තු)",
+        "channel_key": "itn",
+        "channel_name": "ITN",
+        "channel_id": "UCQTcNhAZidy1i9wwmdgf2Lw",
+        "title_keywords": ["Irthu", "ඉර්තු"],
+        "schedule_type": "WE",
     },
 
     # ================= RUPAVAHINI =================

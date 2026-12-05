@@ -103,15 +103,6 @@ DRAMAS = [
         "title_keywords": ["Husmak Lagin", "හුස්මක් ලඟින්"],
         "schedule_type": "WD",
     },
-    {
-        "drama_key": "ae_awidin",
-        "drama_name": "Ae Awidin (ඈ ඇවිදින්)",
-        "channel_key": "derana",
-        "channel_name": "DERANA",
-        "channel_id": "UCRDDfbYPHX_GUJ4lcQYTc8A",
-        "title_keywords": ["Ae Awidin", "ඈ ඇවිදින්"],
-        "schedule_type": "WE",
-    },
 
     # ================= SIRASA TV =================
     {
@@ -169,24 +160,6 @@ DRAMAS = [
         "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
         "title_keywords": ["Jahuta", "ජහුටා"],
         "schedule_type": "WD",
-    },
-    {
-        "drama_key": "natath_ayek_sura_mathin",
-        "drama_name": "Natath Ayek Sura Mathin (නටත් අයෙක් සුරා මතින්)",
-        "channel_key": "swarnavahini",
-        "channel_name": "SWARNAVAHINI",
-        "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
-        "title_keywords": ["Natath Ayek Sura Mathin", "නටත් අයෙක් සුරා මතින්"],
-        "schedule_type": "WE",
-    },
-    {
-        "drama_key": "jaffnadaraya",
-        "drama_name": "Jaffnadaraya (ජැෆ්නාදරය)",
-        "channel_key": "swarnavahini",
-        "channel_name": "SWARNAVAHINI",
-        "channel_id": "UCaIc6SgS90ud_RgMSC6hW_w",
-        "title_keywords": ["Jaffnadaraya", "ජැෆ්නාදරය"],
-        "schedule_type": "WE",
     },
     {
         "drama_key": "bolt_anayak",

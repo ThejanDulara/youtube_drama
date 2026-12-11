@@ -11,27 +11,34 @@ def normalize(s: str) -> str:
 def date_variants(target_date):
     d = target_date
     day = d.day
+    day_padded = f"{day:02d}"
     month_name = d.strftime("%B")
     year = d.year
 
-    def ordinal(n):
+    def ordinal_suffix(n):
         if 10 <= n % 100 <= 20:
-            suf = "th"
-        else:
-            suf = {1:"st",2:"nd",3:"rd"}.get(n % 10, "th")
-        return f"{n}{suf}"
+            return "th"
+        return {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
 
-    return [
-        d.strftime("%Y-%m-%d"),
-        f"{ordinal(day)} {month_name} {year}",
-        f"{day} {month_name} {year}",
-        f"{ordinal(day)} {month_name}",
-        f"{day} {month_name}",
+    suf = ordinal_suffix(day)
+    day_forms = [str(day)] if day >= 10 else [str(day), day_padded]
+
+    variants = [d.strftime("%Y-%m-%d")]
+    for df in day_forms:
+        variants.extend([
+            f"{df}{suf} {month_name} {year}",
+            f"{df} {month_name} {year}",
+            f"{df}{suf} {month_name}",
+            f"{df} {month_name}",
+        ])
+
+    variants.extend([
         d.strftime("%d/%m/%Y"),
         d.strftime("%d-%m-%Y"),
         d.strftime("%Y.%m.%d"),
         d.strftime("%d.%m.%Y"),
-    ]
+    ])
+    return variants
 
 import pytz
 

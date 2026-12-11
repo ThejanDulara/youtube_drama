@@ -245,15 +245,6 @@ DRAMAS = [
         "schedule_type": "WE",
     },
     {
-        "drama_key": "deiyangema_pihitai",
-        "drama_name": "Deiyangema Pihitai (දෙයියන්ගේම පිහිටයි)",
-        "channel_key": "itn",
-        "channel_name": "ITN",
-        "channel_id": "UCQTcNhAZidy1i9wwmdgf2Lw",
-        "title_keywords": ["Deiyangema Pihitai", "දෙයියන්ගේම පිහිටයි"],
-        "schedule_type": "WD",
-    },
-    {
         "drama_key": "irthu",
         "drama_name": "Irthu (ඉර්තු)",
         "channel_key": "itn",
